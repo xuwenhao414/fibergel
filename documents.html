@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <meta name="description" content="FIBERGEL Documents Download - Product datasheets and specifications">
+    <title>Documents Download - FIBERGEL</title>
+    <link rel="icon" href="assets/common/favicon.jpg">
+    <link href="assets/pages/products/pcstyle.css" rel="stylesheet" type="text/css">
+    <link href="assets/pages/products/reset.css" rel="stylesheet" type="text/css">
+    <link href="assets/pages/products/iconfont.css" rel="stylesheet" type="text/css">
+    <link href="assets/pages/products/iconfont(1).css" rel="stylesheet" type="text/css">
+    <link href="assets/pages/products/iconfont(2).css" rel="stylesheet" type="text/css">
+    <link href="assets/pages/products/iconfont(3).css" rel="stylesheet" type="text/css">
+    <link href="assets/pages/products/pager.css" rel="stylesheet" type="text/css">
+    <link href="assets/pages/products/hover-effects.css" rel="stylesheet" type="text/css">
+    <link href="assets/pages/products/antChain.css" rel="stylesheet" type="text/css">
+    <script src="assets/pages/products/jquery.min.js"></script>
+
+    <style>
+        body { font-family: Arial, Helvetica, sans-serif; margin: 0; }
+        .w-products-hero { background: #0e0e0e; color: #fff; padding: 80px 0 56px; text-align: center; }
+        .w-products-hero h1 { font-size: 36px; font-weight: 700; margin: 0 0 10px; color: #fff; letter-spacing: 1px; }
+        .w-products-hero .w-subtitle { font-size: 16px; color: #a0aab4; max-width: 700px; margin: 0 auto; line-height: 1.6; }
+        .w-products-content { max-width: 1200px; margin: 0 auto; padding: 40px 20px 60px; }
+        .w-products-content h2 { font-size: 28px; color: #1f2933; margin: 0 0 8px; text-align: center; }
+        .w-products-content .w-section-desc { text-align: center; color: #6b7280; font-size: 15px; margin: 0 0 32px; }
+        .w-tab-nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 36px; padding-bottom: 20px; border-bottom: 1px solid #e5e7eb; }
+        .w-tab-btn { padding: 8px 20px; border: 1px solid #d1d5db; background: #fff; border-radius: 4px; cursor: pointer; font-size: 13px; color: #555; font-family: inherit; transition: all 0.2s; white-space: nowrap; }
+        .w-tab-btn:hover { border-color: #0061a8; color: #0061a8; }
+        .w-tab-btn.active { background: #0061a8; color: #fff; border-color: #0061a8; }
+        .w-tab-panel { display: none; }
+        .w-tab-panel.active { display: block; }
+        .w-product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px; list-style: none; padding: 0; margin: 0; }
+        .w-product-item { background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; overflow: hidden; transition: box-shadow 0.2s, transform 0.2s; display: flex; flex-direction: column; }
+        .w-product-item:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.1); transform: translateY(-2px); }
+        .w-product-img { width: 100%; height: 180px; background: #f9fafb; display: flex; align-items: center; justify-content: center; padding: 16px; }
+        .w-product-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        .w-product-info { padding: 16px; flex: 1; display: flex; flex-direction: column; }
+        .w-product-name { font-size: 14px; font-weight: 600; color: #1f2933; margin: 0 0 8px; line-height: 1.4; }
+        .w-product-desc { font-size: 12px; color: #6b7280; line-height: 1.5; flex: 1; margin-bottom: 8px; }
+        .w-product-pdf-link { display: inline-block; margin-top: auto; padding: 6px 16px; background: #0061a8; color: #fff; text-decoration: none; border-radius: 3px; font-size: 12px; font-weight: 600; transition: background 0.2s; align-self: flex-start; }
+        .w-product-pdf-link:hover { background: #004d8c; }
+        .w-docs-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .w-docs-table th { background: #0e0e0e; color: #fff; padding: 14px 16px; text-align: left; font-size: 14px; font-weight: 600; }
+        .w-docs-table th:first-child { border-radius: 4px 0 0 0; }
+        .w-docs-table th:last-child { border-radius: 0 4px 0 0; }
+        .w-docs-table td { padding: 12px 16px; border-bottom: 1px solid #e5e7eb; font-size: 14px; color: #374151; }
+        .w-docs-table tr:hover td { background: #f9fafb; }
+        .w-docs-table a { color: #0061a8; text-decoration: none; font-weight: 500; }
+        .w-docs-table a:hover { text-decoration: underline; }
+        @media (max-width: 768px) {
+            .w-products-hero { padding: 48px 16px 36px; }
+            .w-products-hero h1 { font-size: 28px; }
+            .w-product-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+            .w-tab-btn { font-size: 12px; padding: 6px 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div style="background: #0e0e0e; min-width: 1200px;">
+        <div style="width: 1200px; height: 78px; margin: 0 auto; position: relative; display: flex; align-items: center; padding: 0;">
+            <a href="index.html" style="display: flex; align-items: center; margin-left: 32px;">
+                <img src="assets/pages/home/37190285.png" alt="FIBERGEL" style="height: 44px;">
+            </a>
+            <nav style="display: flex; margin-left: 80px; gap: 0; height: 100%;">
+                <a href="index.html" class="nav-link" style="display:flex;align-items:center;padding:0 16px;color:#ccc;text-decoration:none;font-size:14px;height:100%;border-bottom:3px solid transparent;white-space:nowrap;">Home</a>
+                <a href="technology.html" class="nav-link" style="display:flex;align-items:center;padding:0 16px;color:#ccc;text-decoration:none;font-size:14px;height:100%;border-bottom:3px solid transparent;white-space:nowrap;">Technology</a>
+                <a href="applications.html" class="nav-link" style="display:flex;align-items:center;padding:0 16px;color:#ccc;text-decoration:none;font-size:14px;height:100%;border-bottom:3px solid transparent;white-space:nowrap;">Applications</a>
+                <a href="products.html" class="nav-link " style="display:flex;align-items:center;padding:0 16px;color:#ccc;text-decoration:none;font-size:14px;height:100%;border-bottom:3px solid transparent;white-space:nowrap;">Products</a>
+                <a href="quality-control.html" class="nav-link" style="display:flex;align-items:center;padding:0 16px;color:#ccc;text-decoration:none;font-size:14px;height:100%;border-bottom:3px solid transparent;white-space:nowrap;">Quality Control</a>
+                <a href="about.html" class="nav-link" style="display:flex;align-items:center;padding:0 16px;color:#ccc;text-decoration:none;font-size:14px;height:100%;border-bottom:3px solid transparent;white-space:nowrap;">About Us</a>
+                <a href="contact.html" class="nav-link" style="display:flex;align-items:center;padding:0 16px;color:#ccc;text-decoration:none;font-size:14px;height:100%;border-bottom:3px solid transparent;white-space:nowrap;">Contact</a>
+                <a href="documents.html" class="nav-link active" style="display:flex;align-items:center;padding:0 16px;color:#0061a8;text-decoration:none;font-size:14px;height:100%;border-bottom:3px solid #0061a8;white-space:nowrap;font-weight:700;">Documents Download</a>
+            </nav>
+        </div>
+    </div>
+
+    <div class="w-products-hero">
+        <h1>Documents Download</h1>
+        <p class="w-subtitle">Download product datasheets and specifications for all FIBERGEL optical communication products.</p>
+    </div>
+
+    <div class="w-products-content">
+        <h2>All Documents</h2>
+        <p class="w-section-desc">49 datasheets available for download &mdash; click any filename to open the PDF in a new tab</p>
+
+        <table class="w-docs-table">
+            <thead>
+                <tr>
+                    <th style="width:78%;">Document Name</th>
+                    <th style="width:22%;text-align:right;">Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr style="background:#f3f4f6;">
+                        <td colspan="2" style="padding:14px 16px;font-weight:700;color:#1f2933;font-size:15px;">
+                            <span style="display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#6b7280;color:#fff;margin-right:8px;">Other</span>
+                            1 documents
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/特殊__003千兆电口模块规格书(尹艳群20220330对外英飞光创发的，未进行受控)(2022.7.07).pdf" target="_blank">003千兆电口模块规格书(尹艳群20220330对外英飞光创发的，未进行受控)（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/特殊__003千兆电口模块规格书(尹艳群20220330对外英飞光创发的，未进行受控)(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr style="background:#f3f4f6;">
+                        <td colspan="2" style="padding:14px 16px;font-weight:700;color:#1f2933;font-size:15px;">
+                            <span style="display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#6b7280;color:#fff;margin-right:8px;">155M SFP</span>
+                            9 documents
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__155M_850nm_2km_SFP规格书_HB-0P-024_A0(2022.7.25)！.pdf" target="_blank">155M 850nm 2km SFP规格书 HB-0P-024 A0（2022.7.25）！</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__155M_850nm_2km_SFP规格书_HB-0P-024_A0(2022.7.25)！.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__155M_BIDI__20-80kmSFP_规格书HB-0P-026_A0_(_2022.09.07)！.pdf" target="_blank">155M BIDI  20-80kmSFP 规格书HB-0P-026 A0 ( 2022.09.07)！</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__155M_BIDI__20-80kmSFP_规格书HB-0P-026_A0_(_2022.09.07)！.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__155M_BIDI__20-80kmSFP_规格书HB-0P-026_A0(_2022.09.07)？.pdf" target="_blank">155M BIDI  20-80kmSFP 规格书HB-0P-026 A0( 2022.09.07)？</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__155M_BIDI__20-80kmSFP_规格书HB-0P-026_A0(_2022.09.07)？.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__155Mbs_SFP_BIDI_SFP规格书HB-0P-023_A0(2022.7.22).pdf" target="_blank">155Mbs SFP BIDI SFP规格书HB-0P-023 A0（2022.7.22）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__155Mbs_SFP_BIDI_SFP规格书HB-0P-023_A0(2022.7.22).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__155M双纤_1310nm_20km商业级规格书(20220727)！.pdf" target="_blank">155M双纤 1310nm 20km商业级规格书（20220727）！</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__155M双纤_1310nm_20km商业级规格书(20220727)！.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__BIDI_155M_1310-1550nm_20km！.pdf" target="_blank">BIDI 155M 1310-1550nm 20km！</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__BIDI_155M_1310-1550nm_20km！.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__BIDI_155M_1550-1310nm_20km！.pdf" target="_blank">BIDI 155M 1550-1310nm 20km！</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__BIDI_155M_1550-1310nm_20km！.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__双纤_155M_1310nm_20km工业级！.pdf" target="_blank">双纤 155M 1310nm 20km工业级！</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__双纤_155M_1310nm_20km工业级！.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/115M__双纤_155M_1310nm_2km(MM)工业级！.pdf" target="_blank">双纤 155M 1310nm 2km（MM）工业级！</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/115M__双纤_155M_1310nm_2km(MM)工业级！.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr style="background:#f3f4f6;">
+                        <td colspan="2" style="padding:14px 16px;font-weight:700;color:#1f2933;font-size:15px;">
+                            <span style="display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#059669;color:#fff;margin-right:8px;">1.25G SFP</span>
+                            14 documents
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_1310nm_10~80km_SFP规格书HB-0P-009_A0(2022.7.07).pdf" target="_blank">1.25G 1310nm 10~80km SFP规格书HB-0P-009 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_1310nm_10~80km_SFP规格书HB-0P-009_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_1310nm_2km、_10~80km_SFP规格书HB-0P-022_A0(2022.7.11).pdf" target="_blank">1.25G 1310nm 2km、 10~80km SFP规格书HB-0P-022 A0（2022.7.11）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_1310nm_2km、_10~80km_SFP规格书HB-0P-022_A0(2022.7.11).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_1550nm_120km_SFP规格书HB-0P-005_A0(2022.7.07).pdf" target="_blank">1.25G 1550nm 120km SFP规格书HB-0P-005 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_1550nm_120km_SFP规格书HB-0P-005_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_1550nm_40km_SFP规格书HB-0P-013_A0(2022.7.07).pdf" target="_blank">1.25G 1550nm 40km SFP规格书HB-0P-013 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_1550nm_40km_SFP规格书HB-0P-013_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_1550nm_80km_SFP规格书HB-0P-004_A0(2022.7.07).pdf" target="_blank">1.25G 1550nm 80km SFP规格书HB-0P-004 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_1550nm_80km_SFP规格书HB-0P-004_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_1550nm_80km_SFP规格书HB-0P-015_A0(2022.7.07).pdf" target="_blank">1.25G 1550nm 80km SFP规格书HB-0P-015 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_1550nm_80km_SFP规格书HB-0P-015_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_850nm__550m_SFP_Specification_HB-0P-011_A0(2022.7.07)(英文版).pdf" target="_blank">1.25G 850nm  550m SFP Specification HB-0P-011 A0（2022.7.07）（英文版）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_850nm__550m_SFP_Specification_HB-0P-011_A0(2022.7.07)(英文版).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_850nm多模_550m_SFP商业级、工业级规格书HB-0P-004_A0(2022.7.11).pdf" target="_blank">1.25G 850nm多模 550m SFP商业级、工业级规格书HB-0P-004 A0（2022.7.11）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_850nm多模_550m_SFP商业级、工业级规格书HB-0P-004_A0(2022.7.11).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_850nm多模_550m_SFP规格书HB-0P-011_A0(2022.7.07).pdf" target="_blank">1.25G 850nm多模 550m SFP规格书HB-0P-011 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_850nm多模_550m_SFP规格书HB-0P-011_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_SFP_BIDI_20-80kmLC规格书HB-0P-003_A0((2022.7.07)).pdf" target="_blank">1.25G SFP BIDI 20-80kmLC规格书HB-0P-003 A0（（2022.7.07））</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_SFP_BIDI_20-80kmLC规格书HB-0P-003_A0((2022.7.07)).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_SFP_BIDI_20-80kmSC规格书HB-0P-017_A0(2022.7.07).pdf" target="_blank">1.25G SFP BIDI 20-80kmSC规格书HB-0P-017 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_SFP_BIDI_20-80kmSC规格书HB-0P-017_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__1.25G_SFP_电口模块规格书(UEP-AGESRNC)HB-0P-007_A0(2022.7.07).pdf" target="_blank">1.25G SFP 电口模块规格书（UEP-AGESRNC）HB-0P-007 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__1.25G_SFP_电口模块规格书(UEP-AGESRNC)HB-0P-007_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__双纤1.25G_1310nm_2km工业级.pdf" target="_blank">双纤1.25G 1310nm 2km工业级</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__双纤1.25G_1310nm_2km工业级.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/1.25G__双纤1.25G_850nm_550m工业级.pdf" target="_blank">双纤1.25G 850nm 550m工业级</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/1.25G__双纤1.25G_850nm_550m工业级.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr style="background:#f3f4f6;">
+                        <td colspan="2" style="padding:14px 16px;font-weight:700;color:#1f2933;font-size:15px;">
+                            <span style="display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#0891b2;color:#fff;margin-right:8px;">2.5G SFP</span>
+                            2 documents
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/2.5G__2.5G_1310nm_15&40km_SFP规格书HB-0P-010_A0(2022.7.07).pdf" target="_blank">2.5G 1310nm 15&amp;40km SFP规格书HB-0P-010 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/2.5G__2.5G_1310nm_15&40km_SFP规格书HB-0P-010_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/2.5G__2.5G_1550nm_80km_SFP规格书HB-0P-014_A0(2022.7.07).pdf" target="_blank">2.5G 1550nm 80km SFP规格书HB-0P-014 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/2.5G__2.5G_1550nm_80km_SFP规格书HB-0P-014_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr style="background:#f3f4f6;">
+                        <td colspan="2" style="padding:14px 16px;font-weight:700;color:#1f2933;font-size:15px;">
+                            <span style="display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#2563eb;color:#fff;margin-right:8px;">10G SFP+</span>
+                            7 documents
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/10G__10G_1550nm_40&80kmSFP+_规格书__HB-0P-025_A0(2022.8.15).pdf" target="_blank">10G 1550nm 40&amp;80kmSFP+ 规格书  HB-0P-025 A0(2022.8.15)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/10G__10G_1550nm_40&80kmSFP+_规格书__HB-0P-025_A0(2022.8.15).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/10G__10G_850nm_SFP+商业级规格书__HB-0P-001_A0(2022.7.07).pdf" target="_blank">10G 850nm SFP+商业级规格书  HB-0P-001 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/10G__10G_850nm_SFP+商业级规格书__HB-0P-001_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/10G__10G_850nm_SFP+工业级规格书__HB-0P-021_A0(2022.7.07).pdf" target="_blank">10G 850nm SFP+工业级规格书  HB-0P-021 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/10G__10G_850nm_SFP+工业级规格书__HB-0P-021_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/10G__10G_BASE_SFP+_电口模块中文规格书_HB-0P-016_A0(2022.7.07).pdf" target="_blank">10G BASE SFP+ 电口模块中文规格书 HB-0P-016 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/10G__10G_BASE_SFP+_电口模块中文规格书_HB-0P-016_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/10G__10G_LR_10-20-40km_SFP+规格书HB-0P-012_A0(2022.7.07).pdf" target="_blank">10G LR 10-20-40km SFP+规格书HB-0P-012 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/10G__10G_LR_10-20-40km_SFP+规格书HB-0P-012_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/10G__10G_LR_2km_SFP+规格书HB-0P-018_A0(2022.7.07).pdf" target="_blank">10G LR 2km SFP+规格书HB-0P-018 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/10G__10G_LR_2km_SFP+规格书HB-0P-018_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/10G__10G_1270-1330nm_SFP+_BIDI_10-60km_规格书__HB-0P-006_A0(2022.7.07).pdf" target="_blank">10G_1270-1330nm_SFP+_BIDI_10-60km 规格书  HB-0P-006 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/10G__10G_1270-1330nm_SFP+_BIDI_10-60km_规格书__HB-0P-006_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr style="background:#f3f4f6;">
+                        <td colspan="2" style="padding:14px 16px;font-weight:700;color:#1f2933;font-size:15px;">
+                            <span style="display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#7c3aed;color:#fff;margin-right:8px;">25G SFP28</span>
+                            4 documents
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/25G__25G_SFP28_1310nm_10km_Dual_LC_Transceiver_V1.0_(OFSF25G10x-F31)_-_stardard.pdf" target="_blank">25G SFP28 1310nm 10km Dual LC Transceiver V1.0 (OFSF25G10x-F31) - stardard</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/25G__25G_SFP28_1310nm_10km_Dual_LC_Transceiver_V1.0_(OFSF25G10x-F31)_-_stardard.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/25G__25G_SFP28_1310nm_2km_Dual_LC_Transceiver_V1.0_(OFSF25G02x-F31)_-_stardard.pdf" target="_blank">25G SFP28 1310nm 2km Dual LC Transceiver V1.0 (OFSF25G02x-F31) - stardard</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/25G__25G_SFP28_1310nm_2km_Dual_LC_Transceiver_V1.0_(OFSF25G02x-F31)_-_stardard.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/25G__25G-LR_10Km_SFP28规格书_HB-0P-008_A0(2022.7.07).pdf" target="_blank">25G-LR_10Km_SFP28规格书 HB-0P-008 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/25G__25G-LR_10Km_SFP28规格书_HB-0P-008_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/25G__25G_850nm_100m_SFP28规格书__HB-0P-002_A0_(2022.7.07).pdf" target="_blank">25G_850nm_100m_SFP28规格书  HB-0P-002 A0 （2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/25G__25G_850nm_100m_SFP28规格书__HB-0P-002_A0_(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr style="background:#f3f4f6;">
+                        <td colspan="2" style="padding:14px 16px;font-weight:700;color:#1f2933;font-size:15px;">
+                            <span style="display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#dc2626;color:#fff;margin-right:8px;">40G QSFP+</span>
+                            5 documents
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/40G__40G_QSFP+_1.4km_PSM4_transceivers_V1.0(OFQF40G02C-FP4).pdf" target="_blank">40G QSFP+ 1.4km PSM4 transceivers V1.0（OFQF40G02C-FP4)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/40G__40G_QSFP+_1.4km_PSM4_transceivers_V1.0(OFQF40G02C-FP4).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/40G__40G_QSFP+_10km_LR4__C-temp_transceivers_V1.1(OFQ240G10C-FC4).pdf" target="_blank">40G QSFP+ 10km LR4  C-temp transceivers V1.1（OFQ240G10C-FC4)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/40G__40G_QSFP+_10km_LR4__C-temp_transceivers_V1.1(OFQ240G10C-FC4).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/40G__40G_QSFP+_10km_LR4__I-temp_transceivers_V1.1(OFQ240G10F-FC4).pdf" target="_blank">40G QSFP+ 10km LR4  I-temp transceivers V1.1（OFQ240G10F-FC4)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/40G__40G_QSFP+_10km_LR4__I-temp_transceivers_V1.1(OFQ240G10F-FC4).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/40G__40G_QSFP+_10km_PSM4_transceivers_V1.0(OFQF40G10C-FP4).pdf" target="_blank">40G QSFP+ 10km PSM4 transceivers V1.0（OFQF40G10C-FP4)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/40G__40G_QSFP+_10km_PSM4_transceivers_V1.0(OFQF40G10C-FP4).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/40G__40G_QSFP+_SR4_I-temp__transceivers_V1.0.pdf" target="_blank">40G QSFP+ SR4 I-temp  transceivers V1.0</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/40G__40G_QSFP+_SR4_I-temp__transceivers_V1.0.pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr style="background:#f3f4f6;">
+                        <td colspan="2" style="padding:14px 16px;font-weight:700;color:#1f2933;font-size:15px;">
+                            <span style="display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600;background:#ea580c;color:#fff;margin-right:8px;">100G QSFP28</span>
+                            7 documents
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/100G__100G_QSFP28_100m_SR4__transceivers_V1.0(OFQ212GD1C-F85).pdf" target="_blank">100G QSFP28 100m SR4  transceivers V1.0（OFQ212GD1C-F85)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/100G__100G_QSFP28_100m_SR4__transceivers_V1.0(OFQ212GD1C-F85).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/100G__100G_QSFP28_100m_SR4_规格书_HB-0P-019_A0(2022.06.07).pdf" target="_blank">100G QSFP28 100m SR4 规格书 HB-0P-019 A0（2022.06.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/100G__100G_QSFP28_100m_SR4_规格书_HB-0P-019_A0(2022.06.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/100G__100G_QSFP28_10km_LR4__transceivers_V1.0(OFQ212G10C-FQ4).pdf" target="_blank">100G QSFP28 10km LR4  transceivers V1.0（OFQ212G10C-FQ4)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/100G__100G_QSFP28_10km_LR4__transceivers_V1.0(OFQ212G10C-FQ4).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/100G__100G_QSFP28_10km_LR4__规格书_HB-0P-020_A0(2022.7.07).pdf" target="_blank">100G QSFP28 10km LR4  规格书 HB-0P-020 A0（2022.7.07）</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/100G__100G_QSFP28_10km_LR4__规格书_HB-0P-020_A0(2022.7.07).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/100G__100G_QSFP28_10km_PSM4_transceivers_V1.0(OFQ212G10C-FP4).pdf" target="_blank">100G QSFP28 10km PSM4 transceivers V1.0（OFQ212G10C-FP4)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/100G__100G_QSFP28_10km_PSM4_transceivers_V1.0(OFQ212G10C-FP4).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/100G__100G_QSFP28_2km_CWDM4__transceivers_V1.0(OFQ212G02C-FC4).pdf" target="_blank">100G QSFP28 2km CWDM4  transceivers V1.0（OFQ212G02C-FC4)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/100G__100G_QSFP28_2km_CWDM4__transceivers_V1.0(OFQ212G02C-FC4).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><a href="assets/pages/products/datasheets/100G__100G_QSFP28_2km_PSM4_transceivers_V1.0(OFQ212G02C-FP4).pdf" target="_blank">100G QSFP28 2km PSM4 transceivers V1.0（OFQ212G02C-FP4)</a></td>
+                        <td style="text-align:right;">
+                            <a href="assets/pages/products/datasheets/100G__100G_QSFP28_2km_PSM4_transceivers_V1.0(OFQ212G02C-FP4).pdf" target="_blank" style="display:inline-block;background:#0061a8;color:#fff;padding:5px 14px;border-radius:3px;font-size:12px;text-decoration:none;">Download</a>
+                        </td>
+                    </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+    <div style="background:#0e0e0e;color:#9ca3af;padding:48px 20px 28px;text-align:center;margin-top:60px;">
+        <div style="display:flex;justify-content:center;gap:32px;flex-wrap:wrap;margin-bottom:24px;">
+            <a href="index.html" style="color:#9ca3af;text-decoration:none;font-size:14px;">Home</a>
+            <a href="technology.html" style="color:#9ca3af;text-decoration:none;font-size:14px;">Technology</a>
+            <a href="applications.html" style="color:#9ca3af;text-decoration:none;font-size:14px;">Applications</a>
+            <a href="products.html" style="color:#9ca3af;text-decoration:none;font-size:14px;">Products</a>
+            <a href="quality-control.html" style="color:#9ca3af;text-decoration:none;font-size:14px;">Quality Control</a>
+            <a href="about.html" style="color:#9ca3af;text-decoration:none;font-size:14px;">About Us</a>
+            <a href="contact.html" style="color:#9ca3af;text-decoration:none;font-size:14px;">Contact</a>
+            <a href="documents.html" style="color:#9ca3af;text-decoration:none;font-size:14px;">Documents Download</a>
+        </div>
+        <p style="margin:4px 0;">Email: fibergel@163.com &nbsp;&nbsp;|&nbsp;&nbsp; hbfiber@163.com</p>
+        <p style="margin:4px 0;">Tel: 0086-27-81366588 &nbsp;&nbsp;|&nbsp;&nbsp; 13808600861</p>
+        <p style="font-size:12px;color:#6b7280;margin-top:16px;">All rights reserved &copy; Hubei Union-Fiber Technology Co., Ltd.</p>
+    </div>
+</body>
+</html>
