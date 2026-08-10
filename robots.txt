@@ -1,0 +1,16 @@
+# robots.txt for FIBERGEL (www.unionfibergel.com)
+# Allow all search engines to crawl all content
+
+User-agent: *
+Allow: /
+Disallow:
+
+# Allow specific bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.unionfibergel.com/sitemap.xml
